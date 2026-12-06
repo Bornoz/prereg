@@ -8,7 +8,7 @@ claims   84
   open    0
 accuracy 0.927 over 82 scored
 brier    0.0637
-anomalies 423
+anomalies 432
   seq 18: settlement for unknown claim 74fdc76cddde
   seq 19: settlement for unknown claim b7b2967b93c4
   seq 20: settlement for unknown claim d31463661c6c
@@ -432,3 +432,12 @@ anomalies 423
   seq 1014: settlement for unknown claim 87f2fa58303c
   seq 1015: settlement for unknown claim 0e35a8fefbee
   seq 1023: settlement for unknown claim 8d6825899535
+  seq 1025: settlement for unknown claim 91a5244793c5
+  seq 1026: settlement for unknown claim e29253f31cd7
+  seq 1029: settlement for unknown claim 2d7b8b587993
+  seq 1030: settlement for unknown claim b5790c3d481f
+  seq 1031: settlement for unknown claim 73273312f92c
+  seq 1032: settlement for unknown claim aa0061d192b6
+  seq 1033: settlement for unknown claim c3596da0debc
+  seq 1034: settlement for unknown claim 1c153d66b7c7
+  seq 1035: settlement for unknown claim e781a2ccb772
