@@ -1,0 +1,1 @@
+{"definition":"templated = shape diversity <= 0.15 at settlement; varied = > 0.4; measured over 200 messages","nick_diversity":0.96,"room":"bots","sampled":200,"shape_diversity":1.0,"shapes":200,"top_shape":"heartbeat: rust-mongoose-<n>. seed [hex]e<n>c<n>a<n> // status <n>x-critical-policy-check z y x w v u t s r q p o n m l ","writers":192}
