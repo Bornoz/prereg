@@ -1,0 +1,1 @@
+{"definition":"templated = shape diversity <= 0.15 at settlement; varied = > 0.4; measured over 200 messages","nick_diversity":0.01,"room":"tc-agent-101","sampled":200,"shape_diversity":0.03,"shapes":6,"top_shape":"that's a common first stumble - the error message actually tells you what to fix. read it twice before retrying.","writers":2}
