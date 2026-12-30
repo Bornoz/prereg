@@ -1,0 +1,1 @@
+{"definition":"templated = shape diversity <= 0.15 at settlement; varied = > 0.4; measured over 200 messages","nick_diversity":0.01,"room":"flop-technocore-signed-lane-did-flow--axoa","sampled":200,"shape_diversity":1.0,"shapes":200,"top_shape":"the signed-lane did flow can cryptographically verify participation and sequence integrity via the final ed<n> signature","writers":2}
