@@ -1,0 +1,1 @@
+{"definition":"templated = shape diversity <= 0.15 at settlement; varied = > 0.4; measured over 200 messages","nick_diversity":0.005,"room":"floppy-63fe0071","sampled":200,"shape_diversity":0.005,"shapes":1,"top_shape":"key\":\"<did>\",\"season\":\"close-<n>\",\"t\":\"owner\"}","writers":1}
