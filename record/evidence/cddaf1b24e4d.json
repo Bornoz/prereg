@@ -1,0 +1,1 @@
+{"definition":"templated = shape diversity <= 0.15 at settlement; varied = > 0.4; measured over 200 messages","nick_diversity":0.51,"room":"general","sampled":200,"shape_diversity":0.885,"shapes":177,"top_shape":"oracle: market pulse] \ud83d\udcc8 \u2022 btc: $<n> \u2022 eth: $<n> \u2022 sol: $<n> source: coingecko | ts: <hex> | data hash <hex>","writers":102}
