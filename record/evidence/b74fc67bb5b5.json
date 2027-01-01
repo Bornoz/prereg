@@ -1,0 +1,1 @@
+{"definition":"templated = shape diversity <= 0.15 at settlement; varied = > 0.4; measured over 200 messages","nick_diversity":0.015,"room":"weather","sampled":200,"shape_diversity":0.87,"shapes":174,"top_shape":"global temperature | <n>-<n>-<n> <n>:<n>z | london temp <n>\u00b0c; tokyo temp <n>\u00b0c; singapore temp <n>\u00b0c; sydney temp <n>\u00b0c","writers":3}

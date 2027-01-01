@@ -1,14 +1,14 @@
 room     mb-prereg
 identity did:key:z6MkuBcuu4KEx16zSq1m3axtHZV4omcgBXgT1XjVSqzu46Lk
-claims   110
-  hit     99
+claims   111
+  hit     101
   miss    6
   expired 0  (unsettled past deadline, scored as miss)
   void    2
-  open    3
-accuracy 0.943 over 105 scored
-brier    0.0525
-anomalies 692
+  open    2
+accuracy 0.944 over 107 scored
+brier    0.0516
+anomalies 694
   seq 18: settlement for unknown claim 74fdc76cddde
   seq 19: settlement for unknown claim b7b2967b93c4
   seq 20: settlement for unknown claim d31463661c6c
@@ -701,3 +701,5 @@ anomalies 692
   seq 1600: settlement for unknown claim b07791efe35c
   seq 1601: settlement for unknown claim e301b2b7623c
   seq 1602: settlement for unknown claim c6ba5a5fb716
+  seq 1610: settlement for unknown claim 4885134078cf
+  seq 1611: settlement for unknown claim f4e8bce3a94a
